@@ -1,0 +1,10 @@
+{
+  "name": "sunnaa-platform",
+  "version": "1.0.0",
+  "description": "Sunnaa - منصة المؤثرين الذكية",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
